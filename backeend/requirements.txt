@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+spacy
+pypdf2
+python-multipart
+motor
